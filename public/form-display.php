@@ -13,7 +13,6 @@ foreach ($questions as $question) {
 }
 ?>
 
-
 <div id="wpra-rating-form">
     <form id="ratingForm">
         <!-- Step 1: User Info -->

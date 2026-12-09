@@ -6,6 +6,7 @@ jQuery(document).ready(function($) {
         $('.wpra-step').hide();
         $('.wpra-step-' + step).show();
     }
+
     showStep(currentStep);
 
     $('.wpra-next').on('click', function() {
